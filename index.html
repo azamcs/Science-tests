@@ -1,66 +1,62 @@
-<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Science Tests - Punjab Board</title><style>body{font-family:Arial;background:#f2f6ff;margin:0;padding:15px}.box{max-width:650px;margin:auto;background:#fff;padding:20px;border-radius:15px}button{width:100%;padding:14px;margin:7px 0;border:0;border-radius:10px;background:#1769ff;color:#fff;font-size:17px}.opt{background:#eef3ff;color:#000;text-align:left}.sel{background:#1769ff;color:#fff}h2{text-align:center}</style></head><body><div class="box" id="app"></div><script>
-const BANK={
-"9th Physics Ch 1":[
-["SI unit of length is?",["Centimeter","Meter","Kilometer","Inch"],1],
-["SI unit of mass is?",["Gram","Milligram","Kilogram","Ton"],2],
-["Which is a base quantity?",["Speed","Force","Time","Area"],2],
-["Which is a derived quantity?",["Length","Mass","Volume","Temperature"],2],
-["SI unit of time is?",["Minute","Hour","Second","Day"],2],
-["Prefix kilo means?",["10","100","1000","10000"],2],
-["Prefix milli means?",["10^-2","10^-3","10^-6","10^3"],1],
-["1 km is equal to?",["100 m","1000 m","10000 m","10 m"],1],
-["Significant figures in 0.00450 are?",["2","3","4","5"],1],
-["Significant figures in 2.50 are?",["2","3","1","4"],1],
-["Least count of vernier caliper is usually?",["1 mm","0.1 mm","1 cm","0.01 mm"],1],
-["Screw gauge is used to measure?",["Length of room","Diameter of wire","Mass","Time"],1],
-["SI unit of temperature is?",["Celsius","Fahrenheit","Kelvin","Joule"],2],
-["Amount of substance unit is?",["Candela","Mole","Ampere","Kelvin"],1],
-["Electric current unit is?",["Volt","Ohm","Ampere","Watt"],2],
-["Luminous intensity unit is?",["Mole","Candela","Lux","Watt"],1],
-["Area is derived from?",["Mass","Length","Time","Temperature"],1],
-["Speed unit is?",["m","m/s","m/s^2","kg"],1],
-["Volume unit in SI is?",["Litre","m^3","cm^3","ml"],1],
-["Density unit is?",["kg/m","kg/m^2","kg/m^3","g"],2],
-["1 m is equal to?",["10 cm","100 cm","1000 cm","10000 cm"],1],
-["1 kg is equal to?",["100 g","1000 g","10 g","10000 g"],1],
-["Prefix centi means?",["10^-1","10^-2","10^-3","10^2"],1],
-["Prefix mega means?",["10^3","10^6","10^9","10^-6"],1],
-["Scientific notation of 5000 is?",["5x10^2","5x10^3","50x10^2","0.5x10^3"],1],
-["Which instrument measures mass?",["Vernier caliper","Balance","Screw gauge","Stopwatch"],1],
-["Stopwatch measures?",["Length","Mass","Time","Temperature"],2],
-["Random error can be reduced by?",["One reading","Repeating readings","Ignoring","Guessing"],1],
-["Zero error is a type of?",["Random error","Systematic error","Human error","No error"],1],
-["Thickness of a coin is best measured by?",["Meter rod","Vernier caliper","Screw gauge","Tape"],2],
-["Internal diameter of tube is measured by?",["Screw gauge","Vernier caliper","Balance","Thermometer"],1],
-["SI system has base quantities?",["5","6","7","8"],2]
-],
-"9th Chemistry Ch 1":[
-["Chemistry is study of?",["Living things","Matter and its changes","Stars","Earth"],1],
-["Which is an element?",["Water","Oxygen","Salt","Sugar"],1],
-["Symbol of Sodium is?",["So","Na","S","N"],1],
-["Symbol of Potassium is?",["P","Po","K","Pt"],2]
-],
-"9th Biology Ch 1":[
-["Biology is study of?",["Matter","Living organisms","Rocks","Stars"],1],
-["Father of Biology is?",["Darwin","Aristotle","Lamarck","Pasteur"],1],
-["Basic unit of life is?",["Tissue","Organ","Cell","Atom"],2]
-],
-"9th Computer Ch 1":[
-["CPU stands for?",["Central Processing Unit","Computer Personal Unit","Central Program Unit","Control Processing Unit"],0],
-["Which is input device?",["Monitor","Printer","Keyboard","Speaker"],2],
-["Brain of computer is?",["RAM","CPU","Hard disk","Mouse"],1]
-],
-"9th Math Ch 1":[
-["Square root of 144 is?",["11","12","13","14"],1],
-["Value of 2^3 is?",["6","8","9","5"],1],
-["Which is rational number?",["Root 2","Pi","3/4","Root 3"],2]
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Science Tests Punjab Board</title><style>body{font-family:Arial;background:#eef4ff;margin:0;padding:15px}.box{max-width:650px;margin:auto;background:#fff;padding:20px;border-radius:16px}button{width:100%;padding:14px;margin:7px 0;border:0;border-radius:10px;background:#1769ff;color:#fff;font-size:16px;text-align:left}.opt{background:#eef3ff;color:#000}.sel{background:#1769ff;color:#fff}.back{background:#555}h2{text-align:center}p{text-align:center}</style></head><body><div class="box" id="app"></div><script>
+const CH={
+"9th":{
+"Physics":["1 Physical Quantities and Measurements","2 Kinematics","3 Dynamics","4 Turning Effects of Force","5 Work, Energy and Power","6 Mechanical Properties of Matter","7 Thermal Properties of Matter","8 Magnetism","9 Nature of Science"],
+"Chemistry":["1 States of Matter and Phase Changes","2 Atomic Structure","3 Chemical Bonding","4 Stoichiometry","5 Energetics","6 Equilibria","7 Acid Base Chemistry","8 Periodic Table and Periodicity","9 Group Properties and Elements","10 Environmental Chemistry","11 Hydrocarbons"],
+"Biology":["1 The Science of Biology","2 Biodiversity","3 The Cell","4 Cell Cycle","5 Tissues, Organs and Organ Systems","6 Biomolecules","7 Enzymes","8 Bioenergetics","9 Plant Physiology","10 Reproduction in Plants"],
+"Math":["Chapter 1","Chapter 2","Chapter 3","Chapter 4","Chapter 5","Chapter 6","Chapter 7","Chapter 8","Chapter 9","Chapter 10"],
+"Computer":["Chapter 1","Chapter 2","Chapter 3","Chapter 4","Chapter 5","Chapter 6"]
+},
+"10th":{
+"Physics":["10 Thermal Physics","11 Transfer of Thermal Energy","12 Waves","13 Sound","14 Light","15 Electrostatics","16 Electricity","17 Electromagnetism","18 Electromagnetic Induction and EM Waves","19 Electronics","20 Atomic and Nuclear Physics","21 Space and Environment"],
+"Chemistry":["14 States of Matter and Phase Changes","15 Stoichiometry","16 Electrochemistry","17 Reaction Kinetics","18 Salts","19 Nitrogen and Sulphur","20 Water","21 Organic Chemistry","22 Hydrocarbons","23 Alcohols","24 Carboxylic Acids","25 Biochemistry","26 Polymers"],
+"Biology":["1 Human Digestive System","2 Human Respiratory System","3 Human Blood Circulatory System","4 Human Urinary System","5 Coordination","6 Reproduction","7 Inheritance","8 Biotechnology","9 Diseases and Immunity","10 Evolution"],
+"Math":["Unit 1","Unit 2","Unit 3","Unit 4","Unit 5","Unit 6","Unit 7","Unit 8","Unit 9","Unit 10","Unit 11","Unit 12"],
+"Computer":["Chapter 1","Chapter 2","Chapter 3","Chapter 4","Chapter 5","Chapter 6"]
+}};
+const Q={
+"9th|Physics|0":[
+["A student measures length 2.5 cm with meter rod. Significant figures are?",["1","2","3","4"],1],
+["Which quantity is scalar?",["Velocity","Force","Speed","Displacement"],2],
+["SI unit of density is?",["kg m^-3","kg m^-2","g cm^-3 only","kg m"],0],
+["Prefix micro means?",["10^-3","10^-6","10^-9","10^6"],1],
+["0.00035 m in scientific notation is?",["3.5x10^-4 m","35x10^-5 m","3.5x10^4 m","0.35x10^-3 m"],0],
+["Which pair has same unit?",["Work and Power","Energy and Work","Force and Energy","Speed and Acceleration"],1],
+["Least count of screw gauge with pitch 1mm and 100 divisions is?",["0.1mm","0.01mm","1mm","0.001mm"],1],
+["Vernier caliper main scale reading 2.3cm, vernier coincidence 4, LC 0.01cm. Reading is?",["2.34cm","2.304cm","2.7cm","2.04cm"],0],
+["Which is not a base SI unit?",["Kelvin","Candela","Newton","Mole"],2],
+["Dimensionally, area is?",["[L]","[L^2]","[L^3]","[M L]"],1],
+["1 nanometer is equal to?",["10^-6m","10^-9m","10^-12m","10^-3m"],1],
+["Mass of object is 500g. In kg it is?",["5kg","0.5kg","50kg","0.05kg"],1],
+["Which instrument is most precise for diameter of thin wire?",["Meter rod","Vernier caliper","Screw gauge","Measuring tape"],2],
+["Significant figures in 100.0 are?",["1","2","3","4"],3],
+["Derived unit of force is?",["kg m s^-1","kg m s^-2","kg m^2 s^-2","kg m^-1"],1],
+["Which quantity has unit m s^-2?",["Speed","Velocity","Acceleration","Displacement"],2],
+["Temperature in kelvin for 27C is?",["246K","300K","27K","273K"],1],
+["Amount of substance is measured in?",["Candela","Mole","Ampere","Kelvin"],1],
+["If length is measured in cm and mass in g, density unit is?",["kg/m3","g/cm3","g/m","kg/cm"],1],
+["Zero error of screw gauge is corrected by?",["Adding always","Subtracting zero error","Ignoring","Multiplying"],1],
+["Which reading has 3 significant figures?",["0.05","5.00","500","0.5"],1],
+["SI prefix for 10^9 is?",["Mega","Giga","Kilo","Tera"],1],
+["Volume of cube side 2cm is?",["4cm3","6cm3","8cm3","12cm3"],2],
+["Which is vector quantity?",["Mass","Time","Displacement","Temperature"],2],
+["Unit of luminous intensity is?",["Lux","Candela","Lumen","Watt"],1],
+["1 litre is equal to?",["100cm3","1000cm3","10cm3","10000cm3"],1],
+["Precision of instrument depends on?",["Size","Least count","Colour","Mass"],1],
+["A physical quantity must have?",["Only number","Only unit","Number and unit","Only direction"],2],
+["Which set contains only base quantities?",["Length, speed, time","Mass, length, time","Force, mass, area","Volume, density, time"],1],
+["Convert 72 km/h to m/s?",["10m/s","20m/s","25m/s","72m/s"],1],
+["Thickness measured by screw gauge is 1.25mm. In meter it is?",["1.25x10^-3m","1.25x10^-2m","12.5m","0.125m"],0],
+["Which error occurs due to faulty instrument?",["Random","Systematic","Personal only","No error"],1]
 ]};
-let qs=[],idx=0,score=0,sel=-1;
-function shuffle(a){return a.sort(()=>Math.random()-0.5)}
-function home(){let h="<h2>Science Tests</h2><p style='text-align:center'>Punjab Board - New Book<br>Har bar random 30 sawal</p>";for(let k in BANK)h+=`<button onclick="start('${k}')">${k}</button>`;app.innerHTML=h}
-function start(k){qs=shuffle([...BANK[k]]).slice(0,30).map(x=>{let o=x[1].map((t,i)=>({t,c:i==x[2]}));return{q:x[0],o:shuffle(o)}});idx=0;score=0;show()}
-function show(){if(idx>=qs.length){app.innerHTML=`<h2>Result</h2><h2>${score} / ${qs.length}</h2><button onclick="home()">Dobara Test Do</button>`;return}sel=-1;let x=qs[idx];let h=`<p>Sawal ${idx+1} / ${qs.length}</p><h3>${x.q}</h3>`;x.o.forEach((o,i)=>h+=`<button class="opt" id="o${i}" onclick="pick(${i})">${o.t}</button>`);h+=`<button onclick="next()">Next</button>`;app.innerHTML=h}
-function pick(i){sel=i;document.querySelectorAll('.opt').forEach((b,j)=>b.classList.toggle('sel',j==i))}
-function next(){if(sel<0)return alert("Pehle jawab chuno");if(qs[idx].o[sel].c)score++;idx++;show()}
+let cls="",sub="",qs=[],idx=0,score=0,sel=-1,wrong=[];
+function sh(a){return a.sort(()=>Math.random()-.5)}
+function home(){app.innerHTML=`<h2>Science Tests</h2><p>Punjab Board - New Syllabus<br>Har bar random 30 sawal</p><button onclick="subjects('9th')">Class 9th</button><button onclick="subjects('10th')">Class 10th</button>`}
+function subjects(c){cls=c;let h=`<h2>${c} Class</h2>`;for(let s in CH[c])h+=`<button onclick="chapters('${s}')">${s}</button>`;h+=`<button class="back" onclick="home()">Back</button>`;app.innerHTML=h}
+function chapters(s){sub=s;let h=`<h2>${cls} ${s}</h2>`;CH[cls][s].forEach((ch,i)=>{let n=(Q[cls+"|"+s+"|"+i]||[]).length;h+=`<button onclick="start(${i})">${ch} ${n?"":"- Coming Soon"}</button>`});h+=`<button class="back" onclick="subjects(cls)">Back</button>`;app.innerHTML=h}
+function start(i){let bank=Q[cls+"|"+sub+"|"+i];if(!bank){alert("Is chapter ke sawal jald aa rahe hain");return}qs=sh([...bank]).slice(0,30).map(x=>({q:x[0],o:sh(x[1].map((t,j)=>({t,c:j==x[2]})))}));idx=0;score=0;wrong=[];show()}
+function show(){if(idx>=qs.length){let h=`<h2>Result</h2><p><b>${score} / ${qs.length}</b></p>`;wrong.forEach(w=>h+=`<p style="text-align:left"><b>${w.q}</b><br>Sahi jawab: ${w.a}</p>`);h+=`<button onclick="chapters(sub)">Dobara Test</button><button class="back" onclick="home()">Home</button>`;app.innerHTML=h;return}sel=-1;let x=qs[idx],h=`<p>${cls} ${sub} - Sawal ${idx+1}/${qs.length}</p><h3>${x.q}</h3>`;x.o.forEach((o,i)=>h+=`<button class="opt" onclick="pick(${i},this)">${o.t}</button>`);h+=`<button onclick="next()">Next</button>`;app.innerHTML=h}
+function pick(i,b){sel=i;document.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel')}
+function next(){if(sel<0)return alert("Pehle jawab chuno");let x=qs[idx];if(x.o[sel].c)score++;else wrong.push({q:x.q,a:x.o.find(o=>o.c).t});idx++;show()}
 home();
 </script></body></html>
